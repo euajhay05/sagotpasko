@@ -1,8 +1,0 @@
-<!DOCTYPE html><html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Sagot Pasko subok</title>
-<style>body{margin:0;background:#111;display:flex;gap:6px;height:100vh}iframe{border:0;height:100%}#h{flex:1}.p{width:300px}</style></head><body>
-<iframe id="h" title="Host"></iframe><iframe class="p" id="a" title="Player 1"></iframe><iframe class="p" id="b" title="Player 2"></iframe>
-<script>
-const $=i=>document.getElementById(i),D=f=>f.contentDocument,wait=(f,t=0)=>new Promise(r=>{const i=setInterval(()=>{const v=f();if(v){clearInterval(i);r(v)}},100)});
-(async()=>{const F=new URLSearchParams(location.search).get('f')||'',h=$('h');h.src='./'+F+'?host&p=t';(await wait(()=>D(h)?.querySelector('#new'))).click();const c=(await wait(()=>D(h).querySelector('.code'))).textContent;
-for(const [i,n] of [['a','Tita Baby'],['b','Kuya Jun']]){const f=$(i);f.src='./'+F+'?g='+c+'&p='+i;const q=await wait(()=>D(f)?.querySelector('#n'));q.value=n;D(f).querySelector('#f').requestSubmit()}})();
-</script></body></html>
